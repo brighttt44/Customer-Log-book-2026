@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive Golf &amp; New Year Party 2026 — Photo Log Book</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1F3A',
+              light: '#132D52',
+              mid: '#1E3A5F',
+              soft: '#F4F7FB',
+            },
+            festive: {
+              DEFAULT: '#F97316',
+              dark: '#EA580C',
+              light: '#FB923C',
+              cream: '#FFF9F5',
+            },
+            xmasgold: '#FBBF24',
+          },
+          fontFamily: {
+            sans: ['"Prompt"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background: linear-gradient(180deg, #F4F7FB 0%, #FFF9F5 100%);
+      color: #0B1F3A;
+      font-family: 'Prompt', sans-serif;
+    }
+
+    .navy-header-bg {
+      background: linear-gradient(135deg, #071529 0%, #0B1F3A 45%, #1E3A5F 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .orange-gradient {
+      background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+    }
+
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px -10px rgba(11, 31, 58, 0.2);
+      border-color: #F97316;
+    }
+
+    .drop-active {
+      border-color: #F97316 !important;
+      background-color: rgba(249, 115, 22, 0.1) !important;
+      transform: scale(1.01);
+    }
+
+    /* Gentle Falling Snowflakes */
+    #snowContainer {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      overflow: hidden;
+    }
+
+    .snowflake {
+      position: absolute;
+      top: -20px;
+      color: rgba(255, 255, 255, 0.75);
+      text-shadow: 0 0 6px rgba(19, 45, 82, 0.35);
+      user-select: none;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-10vh) translateX(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(50vh) translateX(18px) rotate(180deg);
+      }
+      100% {
+        transform: translateY(110vh) translateX(-12px) rotate(360deg);
+      }
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #E8EEF6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #F97316;
+      border-radius: 9999px;
+    }
+
+    /* Active filter chip */
+    .chip-active {
+      background-color: #F97316 !important;
+      color: #FFFFFF !important;
+      border-color: #EA580C !important;
+      box-shadow: 0 4px 10px rgba(249, 115, 22, 0.25);
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF !important;
+      }
+      .no-print, #snowContainer {
+        display: none !important;
+      }
+      #photoModal {
+        position: static !important;
+        display: block !important;
+        background: #FFFFFF !important;
+        padding: 0 !important;
+      }
+      #photoModalBox {
+        max-height: none !important;
+        box-shadow: none !important;
+        border: none !important;
+        max-width: 100% !important;
+      }
+      .print-header {
+        background: #0B1F3A !important;
+        color: #FFFFFF !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .print-gallery-item {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Gentle Snowflakes Layer -->
+  <div id="snowContainer" aria-hidden="true"></div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-[70] flex flex-col gap-2 no-print"></div>
+
+  <!-- ==================== HERO HEADER ==================== -->
+  <header class="navy-header-bg text-white shadow-xl border-b-4 border-festive no-print">
+    <!-- Subtle SVG Ornament Watermark -->
+    <svg class="hidden md:block absolute -right-10 -bottom-6 w-72 h-72 opacity-10 pointer-events-none" viewBox="0 0 200 200" fill="none">
+      <circle cx="100" cy="110" r="65" stroke="#FB923C" stroke-width="6" />
+      <rect x="86" y="34" width="28" height="16" rx="4" fill="#FBBF24" />
+      <path d="M50 110 C80 90, 120 130, 150 110" stroke="#FBBF24" stroke-width="5" stroke-linecap="round" />
+      <path d="M100 10 L100 34" stroke="#FFFFFF" stroke-width="4" />
+    </svg>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+        <!-- Brand & Title -->
+        <div class="flex items-start sm:items-center gap-4">
+          <!-- Inline SVG Christmas Tree Icon -->
+          <div class="w-16 h-16 rounded-2xl orange-gradient flex items-center justify-center shadow-lg border-2 border-xmasgold/70 shrink-0">
+            <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="32,6 35,13 42,13 36.5,17.5 38.5,24 32,20 25.5,24 27.5,17.5 22,13 29,13" fill="#FBBF24"/>
+              <path d="M32 18 L17 36 H47 L32 18Z" fill="#FFFFFF" fill-opacity="0.95"/>
+              <path d="M32 28 L12 49 H52 L32 28Z" fill="#FFFFFF" fill-opacity="0.9"/>
+              <rect x="27" y="49" width="10" height="9" rx="2" fill="#0B1F3A"/>
+              <circle cx="28" cy="33" r="2.5" fill="#F97316"/>
+              <circle cx="37" cy="40" r="2.5" fill="#FBBF24"/>
+              <circle cx="23" cy="44" r="2.5" fill="#0B1F3A"/>
+            </svg>
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-festive/25 border border-festive-light/60 text-xmasgold text-xs font-medium mb-1.5">
+              <span>❄️</span> Merry Christmas &amp; Happy New Year 2026 <span>🎄</span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight">
+              Executive Golf &amp; New Year Party 2026
+              <span class="text-festive-light font-semibold block sm:inline">— Customer Photo Log Book</span>
+            </h1>
+            <p class="text-xs sm:text-sm text-blue-100 flex flex-wrap items-center gap-x-4 gap-y-1 mt-1">
+              <span><i class="fa-solid fa-location-dot text-festive-light mr-1"></i>Robinswood Golf Club ถ.ลำลูกกา (คลอง 11)</span>
+              <span><i class="fa-regular fa-calendar-check text-xmasgold mr-1"></i>วันพฤหัสที่ 24 ธันวาคม 2569</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Header Actions -->
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <button id="toggleSnowBtn" onclick="toggleSnow()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-xs font-medium transition flex items-center gap-1.5" title="เปิด/ปิดเกล็ดหิมะ">
+            <i class="fa-regular fa-snowflake text-xmasgold"></i> <span id="snowBtnText">ปิดหิมะ</span>
+          </button>
+          <button onclick="exportData()" class="px-3.5 py-2 rounded-xl orange-gradient hover:opacity-95 text-white text-xs sm:text-sm font-medium shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-download"></i> Export JSON
+          </button>
+          <label class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-festive-light/60 text-white text-xs sm:text-sm font-medium transition flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-upload text-festive-light"></i> Import JSON
+            <input type="file" accept=".json,application/json" class="hidden" onchange="importData(event)" />
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN DASHBOARD ==================== -->
+  <main class="relative z-20 flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-5 no-print">
+
+    <!-- Compact Stats Bar -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+      <div class="bg-white rounded-2xl p-3.5 border border-navy/10 shadow-sm flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-users"></i>
+        </div>
+        <div>
+          <p class="text-[11px] text-gray-500">ทั้งหมด</p>
+          <p class="text-xl font-bold text-navy leading-tight">105 <span class="text-xs font-normal text-gray-400">ท่าน</span></p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-3.5 border border-navy/10 shadow-sm flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-blue-100 text-navy flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-golf-ball-tee"></i>
+        </div>
+        <div>
+          <p class="text-[11px] text-gray-500">Golf &amp; Party</p>
+          <p class="text-xl font-bold text-navy leading-tight">84</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-3.5 border border-navy/10 shadow-sm flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-orange-100 text-festive-dark flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div>
+          <p class="text-[11px] text-gray-500">Customer Dinner</p>
+          <p class="text-xl font-bold text-festive-dark leading-tight">19</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-3.5 border border-navy/10 shadow-sm flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div>
+          <p class="text-[11px] text-gray-500">โปรกอล์ฟ</p>
+          <p class="text-xl font-bold text-amber-700 leading-tight">2</p>
+        </div>
+      </div>
+      <div class="col-span-2 sm:col-span-1 bg-gradient-to-br from-navy to-navy-mid text-white rounded-2xl p-3.5 border border-festive/50 shadow-sm flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-festive text-white flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-camera"></i>
+        </div>
+        <div>
+          <p class="text-[11px] text-blue-200">มีรูปแล้ว</p>
+          <p class="text-xl font-bold text-xmasgold leading-tight"><span id="statWithPhoto">0</span> <span class="text-xs font-normal text-blue-200">/ 105</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Quick Filter Chips -->
+    <section class="bg-white rounded-2xl p-4 border border-navy/10 shadow-sm space-y-3">
+      <div class="flex flex-col md:flex-row gap-3">
+        <div class="relative flex-1">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+          <input
+            id="searchInput"
+            type="text"
+            oninput="renderCards()"
+            placeholder="ค้นหาชื่อ, ชื่อเล่น, บริษัท, หรือ BU..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-300 focus:border-festive focus:ring-2 focus:ring-festive/20 outline-none text-sm"
+          />
+        </div>
+        <select id="buSelect" onchange="renderCards()" class="px-3.5 py-2.5 rounded-xl border border-gray-300 focus:border-festive outline-none text-sm bg-white min-w-[160px]">
+          <option value="ALL">ทุก BU</option>
+        </select>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div id="filterChips" class="flex flex-wrap gap-2">
+          <button onclick="setGroupChip('ALL')" data-chip="ALL" class="chip-btn chip-active px-3.5 py-1.5 rounded-full text-xs font-medium border border-gray-300 bg-gray-50 text-navy transition">
+            ทั้งหมด (105)
+          </button>
+          <button onclick="setGroupChip('GOLF_PARTY')" data-chip="GOLF_PARTY" class="chip-btn px-3.5 py-1.5 rounded-full text-xs font-medium border border-gray-300 bg-gray-50 text-navy hover:border-festive transition">
+            <i class="fa-solid fa-golf-ball-tee mr-1"></i>Golf &amp; Party (84)
+          </button>
+          <button onclick="setGroupChip('DINNER')" data-chip="DINNER" class="chip-btn px-3.5 py-1.5 rounded-full text-xs font-medium border border-gray-300 bg-gray-50 text-navy hover:border-festive transition">
+            <i class="fa-solid fa-utensils mr-1"></i>Customer Dinner (19)
+          </button>
+          <button onclick="setGroupChip('PRO')" data-chip="PRO" class="chip-btn px-3.5 py-1.5 rounded-full text-xs font-medium border border-gray-300 bg-gray-50 text-navy hover:border-festive transition">
+            <i class="fa-solid fa-star mr-1 text-xmasgold"></i>โปรกอล์ฟ (2)
+          </button>
+          <button onclick="setGroupChip('HAS_PHOTO')" data-chip="HAS_PHOTO" class="chip-btn px-3.5 py-1.5 rounded-full text-xs font-medium border border-gray-300 bg-gray-50 text-navy hover:border-festive transition">
+            <i class="fa-solid fa-camera mr-1 text-festive"></i>มีรูปแล้ว
+          </button>
+        </div>
+        <span class="text-xs text-gray-500">แสดง <strong id="visibleCount" class="text-navy">105</strong> ท่าน</span>
+      </div>
+    </section>
+
+    <!-- Customer Card Grid -->
+    <section id="cardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></section>
+
+    <!-- Empty State -->
+    <section id="emptyState" class="hidden bg-white rounded-2xl border border-dashed border-gray-300 p-12 text-center">
+      <div class="text-4xl mb-2">🎄</div>
+      <p class="text-navy font-semibold">ไม่พบรายชื่อที่ค้นหา</p>
+      <button onclick="resetAllFilters()" class="mt-3 px-4 py-2 rounded-xl orange-gradient text-white text-sm font-medium shadow">ล้างตัวกรอง</button>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-20 bg-navy text-blue-200 text-xs py-4 mt-8 border-t-2 border-festive/60 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <p>🎄 Executive Golf &amp; New Year Party 2026 — Simple Photo Log Book</p>
+      <p>รูปภาพทั้งหมดถูกบีบอัดและเก็บในเบราว์เซอร์ (localStorage) • กด <strong class="text-festive-light">Export JSON</strong> เพื่อสำรองข้อมูล</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SIMPLE PHOTO LOG BOOK MODAL ==================== -->
+  <div id="photoModal" class="hidden fixed inset-0 z-50 bg-navy/80 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4" onclick="handleModalBackdrop(event)">
+    <div id="photoModalBox" class="bg-white rounded-3xl w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden shadow-2xl border-2 border-festive/40">
+
+      <!-- Modal Header -->
+      <div class="print-header navy-header-bg text-white p-4 sm:p-6 border-b-4 border-festive shrink-0">
+        <div class="flex items-start justify-between gap-4">
+          <div class="flex items-center gap-4 min-w-0">
+            <div id="modalAvatarWrap" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden border-2 border-festive-light bg-navy-mid flex items-center justify-center shrink-0 shadow-md">
+              <span id="modalInitials" class="text-2xl font-bold text-xmasgold">AB</span>
+              <img id="modalAvatarImg" class="w-full h-full object-cover hidden" alt="Avatar" />
+            </div>
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                <span id="modalCode" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-festive text-white">No. 1</span>
+                <span id="modalBu" class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-white/15 text-xmasgold">SCGJWD</span>
+                <span id="modalGroup" class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-blue-500/30 text-blue-100">Golf &amp; Party</span>
+              </div>
+              <h2 id="modalName" class="text-lg sm:text-2xl font-bold leading-snug truncate"></h2>
+              <p class="text-xs sm:text-sm text-festive-light font-medium">
+                <span id="modalNickname"></span>
+                <span id="modalPosition" class="text-blue-100 font-normal"></span>
+              </p>
+              <p id="modalCompany" class="text-xs text-blue-200 truncate mt-0.5"></p>
+            </div>
+          </div>
+
+          <button onclick="closePhotoModal()" class="w-9 h-9 rounded-full bg-white/15 hover:bg-festive text-white flex items-center justify-center transition shrink-0 no-print" title="ปิดหน้าต่าง">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+
+        <!-- Modal Quick Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-2 mt-4 pt-3 border-t border-white/15 no-print">
+          <div class="flex items-center gap-2">
+            <button id="modalPrevBtn" onclick="navigateModal(-1)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium flex items-center gap-1 transition">
+              <i class="fa-solid fa-chevron-left"></i> คนก่อนหน้า
+            </button>
+            <span id="modalCounter" class="text-xs text-xmasgold font-semibold px-2">1 / 105</span>
+            <button id="modalNextBtn" onclick="navigateModal(1)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium flex items-center gap-1 transition">
+              คนถัดไป <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+          <button onclick="window.print()" class="px-3.5 py-1.5 rounded-lg bg-white text-navy hover:bg-festive-cream text-xs font-semibold flex items-center gap-1.5 shadow transition">
+            <i class="fa-solid fa-print text-festive"></i> พิมพ์หน้ารูปภาพ
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Scrollable Body -->
+      <div class="p-4 sm:p-6 overflow-y-auto flex-1 space-y-5 bg-festive-cream/50">
+
+        <!-- Prominent Upload Area -->
+        <div
+          id="uploadDropZone"
+          onclick="document.getElementById('modalPhotoInput').click()"
+          class="border-2 border-dashed border-festive/60 bg-white hover:bg-orange-50/70 rounded-2xl p-6 text-center cursor-pointer transition no-print"
+        >
+          <input id="modalPhotoInput" type="file" accept="image/*" multiple class="hidden" onchange="handlePhotoUpload(event)" />
+          <div class="w-14 h-14 mx-auto rounded-2xl orange-gradient text-white flex items-center justify-center shadow-md mb-3">
+            <i class="fa-solid fa-cloud-arrow-up text-2xl"></i>
+          </div>
+          <p class="font-bold text-navy text-base">คลิกเพื่อเลือกรูปภาพ หรือลากวางรูปที่นี่</p>
+          <p class="text-xs text-gray-500 mt-1">เลือกได้หลายรูปพร้อมกัน / ถ่ายจากกล้องมือถือได้ทันที (บีบอัดขนาดอัตโนมัติ)</p>
+        </div>
+
+        <!-- Gallery Header -->
+        <div class="flex items-center justify-between">
+          <h3 class="font-bold text-navy flex items-center gap-2">
+            <i class="fa-solid fa-images text-festive"></i> รูปภาพของลูกค้า (<span id="modalPhotoCount">0</span> รูป)
+          </h3>
+          <span class="text-[11px] text-gray-500 no-print">คลิกที่รูปเพื่อขยายเต็มจอ</span>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="modalGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+        <!-- Empty Gallery -->
+        <div id="modalGalleryEmpty" class="hidden bg-white border border-dashed border-gray-300 rounded-2xl p-10 text-center text-gray-400">
+          <i class="fa-regular fa-images text-4xl mb-2 text-navy/30"></i>
+          <p class="text-sm font-medium text-gray-500">ยังไม่มีรูปภาพสำหรับท่านนี้</p>
+          <p class="text-xs mt-1">กดปุ่มอัปโหลดด้านบนเพื่อเพิ่มรูปภาพได้เลยครับ</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-[60] bg-navy/95 flex items-center justify-center p-4 no-print" onclick="closeLightbox(event)">
+    <button onclick="closeLightbox(null, true)" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-festive text-white flex items-center justify-center transition">
+      <i class="fa-solid fa-xmark text-lg"></i>
+    </button>
+    <div class="max-w-4xl w-full text-center" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="Full View" class="max-h-[82vh] mx-auto rounded-2xl shadow-2xl object-contain border border-white/20" />
+      <p id="lightboxCaption" class="text-white font-medium mt-3 text-sm sm:text-base"></p>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. ALL 105 ATTENDEES DATA
+    // =========================================================================
+    const ATTENDEES = [
+      // Pro Golfers (2)
+      { id: 'P1', code: 'Pro 1', group: 'PRO', bu: 'SCGJWD', company: 'โปรกอล์ฟ', golf: 'N', party: 'Y', name: 'ปาจรีย์ อนันต์นฤการ', nickname: 'โปรเมียว', position: 'โปรกอล์ฟ' },
+      { id: 'P2', code: 'Pro 2', group: 'PRO', bu: 'SCGJWD', company: 'โปรกอล์ฟ', golf: 'N', party: 'Y', name: 'อชิรญาณ์ ศรีวงษ์', nickname: 'วันออน', position: 'โปรกอล์ฟ' },
+
+      // Golf & Party (84)
+      { id: 'G1', code: '1', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณบรรณ เกษมทรัพย์', nickname: 'บรรณ', position: 'Co-CEO' },
+      { id: 'G2', code: '2', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณชวนินทร์ บัณฑิตกฤษดา', nickname: 'พี', position: 'Co-CEO' },
+      { id: 'G3', code: '3', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณอัจฉรา นิมิตรปัญญา', nickname: 'อัจ', position: 'Managing Director - Cold Chain Group' },
+      { id: 'G4', code: '4', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณจันทนิดา สาริกะภูติ', nickname: 'เปิ้น', position: 'กรรมการบริษัท' },
+      { id: 'G5', code: '5', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณปรเมศวร์ นิสากรเสน', nickname: 'ป๊อป', position: 'กรรมการบริษัท' },
+      { id: 'G6', code: '6', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'นายนิธิ ภัทรโชค', nickname: 'พี่นิธิ', position: 'ประธานกรรมการบริษัท/กรรมการบริษัท' },
+      { id: 'G7', code: '7', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'นายวิเชฐ ตันติวานิช', nickname: 'พี่เว้', position: 'กรรมการบริษัท/ประธานกรรมการตรวจสอบ' },
+      { id: 'G8', code: '8', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'นายปกรณ มาตระกูล', nickname: 'พี่ปกรณ', position: 'กรรมการบริษัท' },
+      { id: 'G9', code: '9', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณบดินท ตัณฑไพบูลย์', nickname: 'ช้าง', position: 'Managing Director - Transport Group' },
+      { id: 'G10', code: '10', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณอุดร คงคาเขตร', nickname: 'ต้น', position: 'Senior Vice President B2B2C Business' },
+      { id: 'G11', code: '11', group: 'GOLF_PARTY', bu: 'Autologic', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณเกียรติศักดิ์ ดิษยะนันท์', nickname: 'หน่อง', position: 'GM Autologic' },
+      { id: 'G12', code: '12', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณเกียรติศักดิ์ ปัญญานะ', nickname: 'เล็ก', position: 'AVP Packaging Business' },
+      { id: 'G13', code: '13', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณวุฒิวรนาจ มีสวัสดิ์', nickname: 'นาจ', position: 'Assistant Vice President - Paper Container Business' },
+      { id: 'G14', code: '14', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณวิทยา อินทรบุตร', nickname: 'แม้ว', position: 'Assistant Vice President - Northern Operation' },
+      { id: 'G15', code: '15', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณพาชมภู ตุลยาทร', nickname: 'ชมพู่', position: 'Executive Office Manager' },
+      { id: 'G16', code: '16', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'คุณวราภรณ์ คล่องเชิงสาน', nickname: 'แอ๊ว', position: 'Senior Executive Secretary' },
+      { id: 'G17', code: '17', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณถิรวัฒน์ พูนกาญจนะโรจน์', nickname: 'พี่หก', position: 'Executive Vice President - B2B Sales' },
+      { id: 'G18', code: '18', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณสุรชัย จบศรี', nickname: 'พี่มืด', position: 'VP-RMC Business' },
+      { id: 'G19', code: '19', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณสมชาย นุ้ยมาก', nickname: 'พี่นุ้ย', position: 'พนักงานจัดการประจำ B2B Sales' },
+      { id: 'G20', code: '20', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณรุ่งโรจน์ รุ่งโรจน์สุนทร', nickname: 'พี่โรจน์', position: 'Marketing Bag Cement and Mortar Products Director' },
+      { id: 'G21', code: '21', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท เอสซีจี ดิสทริบิวชั่น จำกัด', golf: 'Y', party: 'Y', name: 'คุณพรรธนสร เสถียรรุ่งเรือง', nickname: 'พี่ป๊อป', position: 'Modern Trade Sales Director' },
+      { id: 'G22', code: '22', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท เอสซีจี ดิสทริบิวชั่น จำกัด', golf: 'Y', party: 'Y', name: 'คุณชุตินันท์ สิริวสุวัตร', nickname: 'พี่ชุ', position: 'Vice President - Key Account Management' },
+      { id: 'G23', code: '23', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ปูนซิเมนต์ไทย (ทุ่งสง) จำกัด', golf: 'Y', party: 'Y', name: 'คุณธิปไตย ระกำทอง', nickname: 'พี่ธิปไตย', position: 'Managing Director - QMIX' },
+      { id: 'G24', code: '24', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ควอลิตี้คอนสตรัคชั่นโปรดัคส์ จำกัด (มหาชน)', golf: 'Y', party: 'Y', name: 'คุณณรงค์เวทย์ วจนพานิช', nickname: 'พี่เวทย์', position: 'Managing Director - QCON /QCE' },
+      { id: 'G25', code: '25', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณชัยพร ตระกูลพล', nickname: 'พี่เอ็ม', position: 'RMC Director - Metro' },
+      { id: 'G26', code: '26', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณภัทรพันธ์ กมลาภรณ์', nickname: 'พี่โก้', position: 'RMC Director - North' },
+      { id: 'G27', code: '27', group: 'GOLF_PARTY', bu: 'Cement', company: 'SCG Chemicals (LSP)', golf: 'Y', party: 'Y', name: 'คุณมนตรี คุณวันดี', nickname: '-', position: 'HSSE Department Manager' },
+      { id: 'G28', code: '28', group: 'GOLF_PARTY', bu: 'Cement', company: 'SCG Chemicals', golf: 'Y', party: 'Y', name: 'คุณสรรเสริญ ไกรภัสสร์พงษ์', nickname: '-', position: 'Manager-Investment' },
+      { id: 'G29', code: '29', group: 'GOLF_PARTY', bu: 'Cement', company: 'SCI Eco Services', golf: 'Y', party: 'Y', name: 'คุณปัญญา ณัฏฐาชัย', nickname: 'ไช้', position: 'Municipal Waste Director' },
+      { id: 'G30', code: '30', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ควอลิตี้คอนสตรัคชั่นโปรดัคส์ จำกัด (มหาชน)', golf: 'Y', party: 'Y', name: 'คุณวิวัฒน์ กิจการเจริญสิน', nickname: 'พี่วัฒน์', position: 'ผู้อำนวยการฝ่ายการตลาดและขาย' },
+      { id: 'G31', code: '31', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ควอลิตี้คอนสตรัคชั่นโปรดัคส์ จำกัด (มหาชน)', golf: 'Y', party: 'Y', name: 'คุณกรวุฒิ บุญนาค', nickname: 'พี่เค', position: 'ผู้จัดการฝ่ายขาย' },
+      { id: 'G32', code: '32', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท เอสซีจี ซิเมนต์ จำกัด', golf: 'Y', party: 'Y', name: 'คุณเจริญชัย เฉลียวเกรียงไกร', nickname: 'พี่เลี่ยว', position: 'Vice President - Bio-Circular Business' },
+      { id: 'G33', code: '33', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท สยามไฟเบอร์ซีเมนต์กรุ๊ป จำกัด', golf: 'Y', party: 'Y', name: 'คุณยรรยง ทุ่งพรวน', nickname: '-', position: 'Managing Director - Panel World' },
+      { id: 'G34', code: '34', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณประพนธ์ สุขเกษา', nickname: 'พี่เอก', position: 'RMC Director - East' },
+      { id: 'G35', code: '35', group: 'GOLF_PARTY', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'Y', party: 'Y', name: 'คุณสรากร หอมทรัพย์', nickname: 'พี่บิว', position: 'RMC Director - West' },
+      { id: 'G36', code: '36', group: 'GOLF_PARTY', bu: 'Circular', company: 'บริษัท เอส ซี ไอ อีโค่ เซอร์วิสเซส จำกัด', golf: 'Y', party: 'Y', name: 'คุณฉลอง ลิ่มสุนทรากุล', nickname: 'พี่ฉลอง', position: 'Waste Circular Business Director' },
+      { id: 'G37', code: '37', group: 'GOLF_PARTY', bu: 'Chem', company: 'SCG Chemicals Public Company Limited', golf: 'Y', party: 'Y', name: 'คุณศักดิ์ชัย ปฏิภาณปรีชาวุฒิ', nickname: 'พี่แสง', position: 'ประธานเจ้าหน้าที่บริหารและกรรมการผู้จัดการใหญ่' },
+      { id: 'G38', code: '38', group: 'GOLF_PARTY', bu: 'Chem', company: 'SCG Chemicals Public Company Limited', golf: 'Y', party: 'Y', name: 'คุณสุรชา อุดมศักดิ์', nickname: 'พี่ชา', position: 'ประธานเจ้าหน้าที่สายงานปฏิบัติการและนวัตกรรม เอสซีจี เคมิคอลส์' },
+      { id: 'G39', code: '39', group: 'GOLF_PARTY', bu: 'Chem', company: 'SCG Chemicals Public Company Limited', golf: 'Y', party: 'Y', name: 'คุณธาร์นา เสนี', nickname: 'พี่ธาร์นา', position: 'Vice president' },
+      { id: 'G40', code: '40', group: 'GOLF_PARTY', bu: 'Chem', company: 'SCG Chemicals Public Company Limited', golf: 'Y', party: 'Y', name: 'คุณนภิส เทพรักษ์', nickname: 'พี่แอร์', position: 'Director-People and Organization' },
+      { id: 'G41', code: '41', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท แกรนด์ สยาม คอมโพสิต จำกัด', golf: 'Y', party: 'Y', name: 'คุณสมเจน สุขศรีพานิชย์', nickname: 'พี่สมเจน', position: 'รองกรรมการผู้จัดการ GSC' },
+      { id: 'G42', code: '42', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท ไทยโพลิเอททีลีน จำกัด', golf: 'Y', party: 'Y', name: 'คุณปราโมทย์ คมโนภาส', nickname: 'พี่โมทย์', position: 'กรรมการผู้จัดการ TPE' },
+      { id: 'G43', code: '43', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท ไทยโพลิเอททีลีน จำกัด', golf: 'Y', party: 'Y', name: 'คุณณัฐพล พงศ์เผ่าไทย', nickname: 'พี่แชมป์', position: 'Warehouse and Materials Management Manager' },
+      { id: 'G44', code: '44', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท ไทยโพลิเอททีลีน จำกัด', golf: 'Y', party: 'Y', name: 'คุณบรรเจิด เวกสูงเนิน', nickname: 'พี่เจิด', position: 'Manufacturing Packaging Manager' },
+      { id: 'G45', code: '45', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท นวพลาสติกอุตสาหกรรม จำกัด', golf: 'Y', party: 'Y', name: 'คุณปิยะ สุขสว่าง', nickname: 'พี่ปิยะ', position: 'Supply Chain Director' },
+      { id: 'G46', code: '46', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท นวพลาสติกอุตสาหกรรม จำกัด', golf: 'Y', party: 'Y', name: 'คุณนพพล สัมมาประสิทธิ์', nickname: 'พี่นพพล', position: 'ผู้จัดการฝ่าย Commercial' },
+      { id: 'G47', code: '47', group: 'GOLF_PARTY', bu: 'Chem', company: 'TPC', golf: 'Y', party: 'Y', name: 'คุณวิสิษฐ ดอนชัย', nickname: '-', position: 'Head of Supply chain operations' },
+      { id: 'G48', code: '48', group: 'GOLF_PARTY', bu: 'Chem', company: 'บริษัท ไทย เอ็มเอ็มเอ จำกัด', golf: 'Y', party: 'Y', name: 'คุณฉัตรพงษ์ ศุภธนพัฒน์', nickname: '-', position: 'Monomer & Acrylic Sheet Business Division Manager' },
+      { id: 'G49', code: '49', group: 'GOLF_PARTY', bu: 'Chem', company: 'Grand Siam Composites Co., Ltd.', golf: 'Y', party: 'Y', name: 'พิศิษฎ์ อนันตศิลากุล', nickname: '-', position: 'ผู้จัดการส่วน Supply Chain' },
+      { id: 'G50', code: '50', group: 'GOLF_PARTY', bu: 'Steel', company: 'เอ็นเอส-สยามยูไนเต็ดสตีล', golf: 'Y', party: 'Y', name: 'คุณจีรเดช สัตยายุทย์', nickname: 'จุ๊', position: 'รองกรรมการผู้จัดการ' },
+      { id: 'G51', code: '51', group: 'GOLF_PARTY', bu: 'Steel', company: 'เอ็นเอส-สยามยูไนเต็ดสตีล', golf: 'Y', party: 'Y', name: 'เกรียงศักดิ์ ตั้งประดับเกียรติ', nickname: 'พี่ตง', position: 'ผู้จัดการฝ่าย Sales & Marketing (GM)' },
+      { id: 'G52', code: '52', group: 'GOLF_PARTY', bu: 'Steel', company: 'เอ็นเอส-สยามยูไนเต็ดสตีล', golf: 'Y', party: 'Y', name: 'Shinto San', nickname: '-', position: 'VP' },
+      { id: 'G53', code: '53', group: 'GOLF_PARTY', bu: 'Steel', company: 'เอ็นเอส-สยามยูไนเต็ดสตีล', golf: 'Y', party: 'Y', name: 'คุณอภิบาล ธีรกุลถิชา', nickname: 'พี่ป้อม', position: 'Logistics Department Manager' },
+      { id: 'G54', code: '54', group: 'GOLF_PARTY', bu: 'Steel', company: 'SCG Steels', golf: 'Y', party: 'Y', name: 'คุณธีรยุทธ มหาสุเมธกุล', nickname: 'ยุทธ', position: 'STEEL Business Director' },
+      { id: 'G55', code: '55', group: 'GOLF_PARTY', bu: 'Steel', company: 'SCG Steels', golf: 'Y', party: 'Y', name: 'คุณกมล นพรัตน์', nickname: 'ตุ้ย', position: 'Sales Manager' },
+      { id: 'G56', code: '56', group: 'GOLF_PARTY', bu: 'Steel', company: 'TATA Steel (Thailand)', golf: 'Y', party: 'Y', name: 'คุณชัยเฉลิม บุญญานุวัตร', nickname: 'พี่เหลิม', position: 'VP-การตลาดและขาย' },
+      { id: 'G57', code: '57', group: 'GOLF_PARTY', bu: 'Steel', company: 'TATA Steel (Thailand)', golf: 'Y', party: 'Y', name: 'คุณพรชัย ตั้งวรกุลชัย', nickname: 'พี่พรชัย', position: 'VP-โรงงาน NTS' },
+      { id: 'G58', code: '58', group: 'GOLF_PARTY', bu: 'Steel', company: 'บริษัท เหล็กสยามยามาโตะ จำกัด (SYS)', golf: 'Y', party: 'Y', name: 'คุณสุทธาสินี ภู่อิ่ม', nickname: 'พี่แอ๋น', position: 'Procurement Accounting Division Manager' },
+      { id: 'G59', code: '59', group: 'GOLF_PARTY', bu: 'Steel', company: 'บริษัท เหล็กสยามยามาโตะ จำกัด (SYS)', golf: 'Y', party: 'Y', name: 'คุณเจษฎา ปลั่งมณี', nickname: 'พี่เจษ', position: 'กรรมการผู้จัดการ' },
+      { id: 'G60', code: '60', group: 'GOLF_PARTY', bu: 'Steel', company: 'บริษัท เหล็กสยามยามาโตะ จำกัด (SYS)', golf: 'Y', party: 'Y', name: 'สกนาถ อำนวยเกียรติ', nickname: 'พี่เอ้', position: 'ผู้จัดการส่วนจัดหาทั่วไป' },
+      { id: 'G61', code: '61', group: 'GOLF_PARTY', bu: 'Energy', company: 'เอสซีจี ซีเมนต์แอนด์กรีนโซลูชั่น', golf: 'Y', party: 'Y', name: 'คุณวิสุทธ จงเจริญกิจ', nickname: 'วิสุทธ', position: 'Executive Vice President - Green Circular Business' },
+      { id: 'G62', code: '62', group: 'GOLF_PARTY', bu: 'Energy', company: 'SCG International Corporations', golf: 'Y', party: 'Y', name: 'คุณยงยศ ผลธนาวัฒน์', nickname: 'เก๋', position: 'Vice President - Global Commercial and Distribution Business' },
+      { id: 'G63', code: '63', group: 'GOLF_PARTY', bu: 'Energy', company: 'SCG International Corporations', golf: 'Y', party: 'Y', name: 'คุณศิริชัย บุญชวาล', nickname: 'กวาง', position: 'Cement Business Division Manager' },
+      { id: 'G64', code: '64', group: 'GOLF_PARTY', bu: 'Energy', company: 'Cem Support', golf: 'Y', party: 'Y', name: 'ดร.สุรพิชญ์ ภู่วรวรรณ', nickname: 'Dr.Big', position: 'Managing Director' },
+      { id: 'G65', code: '65', group: 'GOLF_PARTY', bu: 'Energy', company: 'SCG Cement', golf: 'Y', party: 'Y', name: 'คุณหัสชัย ประหารภาพ', nickname: 'หัส', position: 'EVP Cement operation' },
+      { id: 'G66', code: '66', group: 'GOLF_PARTY', bu: 'Packaging', company: 'บริษัท สยามคราฟท์อุตสาหกรรม จำกัด', golf: 'Y', party: 'Y', name: 'คุณภัควัต ภาษีผล', nickname: 'ท็อป', position: 'ประธานเจ้าหน้าที่ปฏิบัติการ กิจการกระดาษบรรจุภัณฑ์' },
+      { id: 'G67', code: '67', group: 'GOLF_PARTY', bu: 'Packaging', company: 'บริษัท สยามฟอเรสทรี จำกัด', golf: 'Y', party: 'Y', name: 'คุณมหาศาล ธีรวรุตม์', nickname: 'พี่ใหญ่', position: 'กรรมการผู้จัดการ' },
+      { id: 'G68', code: '68', group: 'GOLF_PARTY', bu: 'Packaging', company: 'บริษัท เอสซีจี แพคเกจจิ้ง จำกัด (มหาชน)', golf: 'Y', party: 'Y', name: 'คุณอำนวย ภัทรมงคลกุล', nickname: 'พี่นวย', position: 'Commercial Director - Food and Nutrition' },
+      { id: 'G69', code: '69', group: 'GOLF_PARTY', bu: 'Autologic', company: 'Isuzu Motor', golf: 'Y', party: 'Y', name: 'คุณวิรัตน์ ยุทธยงค์', nickname: 'แก้ว', position: '-' },
+      { id: 'G70', code: '70', group: 'GOLF_PARTY', bu: 'Autologic', company: 'KRC', golf: 'Y', party: 'Y', name: 'ปิติ พรกิตติยานนท์', nickname: 'ปิติ', position: '-' },
+      { id: 'G71', code: '71', group: 'GOLF_PARTY', bu: 'Autologic', company: 'RMA', golf: 'Y', party: 'Y', name: 'คุณศรุดา ไชยวงศ์', nickname: 'เก๋', position: '-' },
+      { id: 'G72', code: '72', group: 'GOLF_PARTY', bu: 'B2B2C', company: 'SCG Décor', golf: 'Y', party: 'Y', name: 'คุณนำพล มลิชัย', nickname: 'พี่ต๋อง', position: 'กรรมการผู้จัดการใหญ่' },
+      { id: 'G73', code: '73', group: 'GOLF_PARTY', bu: 'CO CEO', company: 'LSP', golf: 'Y', party: 'Y', name: 'Mr.Sittharpat Leuangaramsri', nickname: 'พี่เหลือง', position: 'Supply Chain Department Manager' },
+      { id: 'G74', code: '74', group: 'GOLF_PARTY', bu: 'CO CEO', company: 'LSP', golf: 'Y', party: 'Y', name: 'Mr.Siripan Artnonla', nickname: 'พี่ Hope', position: 'Director-Manufacturing - Downstream' },
+      { id: 'G75', code: '75', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'Miss Kallaya Sarngtawan', nickname: 'พี่กัล', position: 'Vice President-Vietnam Business' },
+      { id: 'G76', code: '76', group: 'GOLF_PARTY', bu: 'Commodity', company: 'Mitr Phol Group', golf: 'Y', party: 'Y', name: 'คุณวีรกร สายเทพ', nickname: 'พี่ตุ่ย', position: 'Mitr Phol Group' },
+      { id: 'G77', code: '77', group: 'GOLF_PARTY', bu: 'CO CEO', company: '-', golf: 'Y', party: 'Y', name: 'คุณพิชาวีร์ วรพัทธ์โภคิน', nickname: '-', position: '-' },
+      { id: 'G78', code: '78', group: 'GOLF_PARTY', bu: 'CO CEO', company: 'บมจ. ทริพเพิล ไอ โลจิสติกส์', golf: 'Y', party: 'Y', name: 'คุณทิพย์ ดาลาล', nickname: 'ทิพย์', position: 'บมจ. ทริพเพิล ไอ โลจิสติกส์' },
+      { id: 'G79', code: '79', group: 'GOLF_PARTY', bu: 'CO CEO', company: 'บมจ. ทริพเพิล ไอ โลจิสติกส์', golf: 'Y', party: 'Y', name: 'คุณธนัท ตาตะยานนท์', nickname: 'พี่โบ้', position: 'บมจ. ทริพเพิล ไอ โลจิสติกส์' },
+      { id: 'G80', code: '80', group: 'GOLF_PARTY', bu: 'CO CEO', company: 'บมจ. ทริพเพิล ไอ โลจิสติกส์', golf: 'Y', party: 'Y', name: 'นายวิรัช นอบน้อมธรรม', nickname: 'พี่ฮูก', position: 'บมจ. ทริพเพิล ไอ โลจิสติกส์' },
+      { id: 'G81', code: '81', group: 'GOLF_PARTY', bu: 'SCGJWD', company: 'SCGJWD', golf: 'Y', party: 'Y', name: 'วินิจ วิจิตรธนาพร', nickname: 'พี่อ๊อด', position: '-' },
+      { id: 'G82', code: '82', group: 'GOLF_PARTY', bu: 'IT', company: 'CBM/ Building mat', golf: 'Y', party: 'Y', name: 'ธงชัย โสภณ', nickname: 'พี่ธง', position: '-' },
+      { id: 'G83', code: '83', group: 'GOLF_PARTY', bu: 'IT', company: 'SCGC', golf: 'Y', party: 'Y', name: 'นายเฑวิณฑร์ สมงาม', nickname: 'พี่เท', position: '-' },
+      { id: 'G84', code: '84', group: 'GOLF_PARTY', bu: 'IT', company: 'CBM/QCON', golf: 'Y', party: 'Y', name: 'กิตติ สุนทรมโนกุล', nickname: 'พี่แก็ส', position: '-' },
+
+      // Customer Dinner (19)
+      { id: 'D1', code: 'D1', group: 'DINNER', bu: 'Cement', company: 'บริษัท ผลิตภัณฑ์และวัตถุก่อสร้าง จำกัด', golf: 'N', party: 'Y', name: 'คุณอัจฉรา อุ่นวิจิตร', nickname: 'พี่เป่า', position: 'Data-Driven E2E Value Creation Director' },
+      { id: 'D2', code: 'D2', group: 'DINNER', bu: 'Cement', company: 'บริษัท เอสซีจี ดิสทริบิวชั่น จำกัด', golf: 'N', party: 'Y', name: 'คุณศิริชัย เหล็กเพชร', nickname: 'พี่ไก่', position: 'Executive Vice President - Building Mat & Operation' },
+      { id: 'D3', code: 'D3', group: 'DINNER', bu: 'Cement', company: 'บริษัท เอสซีจี ดิสทริบิวชั่น จำกัด', golf: 'N', party: 'Y', name: 'คุณธนพงศ์ บุญจันทร', nickname: 'พี่อ้อม', position: 'Marketing and Sales Transformer Business Director' },
+      { id: 'D4', code: 'D4', group: 'DINNER', bu: 'Cement', company: 'บริษัท ควอลิตี้คอนสตรัคชั่นโปรดัคส์ จำกัด (มหาชน)', golf: 'N', party: 'Y', name: 'คุณวรรณภร คาวีสินธุ์', nickname: 'พี่อิ๋ว', position: 'ผู้จัดการฝ่ายบริการลูกค้า' },
+      { id: 'D5', code: 'D5', group: 'DINNER', bu: 'Cement', company: 'เอสซีจี ซิเมนต์-ผลิตภัณฑ์ก่อสร้าง', golf: 'N', party: 'Y', name: 'คุณกริช ชินประสาทศักดิ์', nickname: 'พี่กิจ(ชิน)', position: 'Smart Structure Business Director' },
+      { id: 'D6', code: 'D6', group: 'DINNER', bu: 'Cement', company: 'เอสซีจี ซิเมนต์-ผลิตภัณฑ์ก่อสร้าง', golf: 'N', party: 'Y', name: 'คุณศิริลักษณ์ วงศ์ปุกแก้ว', nickname: 'พี่บี', position: 'RMC Innovation and Engineering Technology Director' },
+      { id: 'D7', code: 'D7', group: 'DINNER', bu: 'Cement', company: 'เอสซีจี ซิเมนต์-ผลิตภัณฑ์ก่อสร้าง', golf: 'N', party: 'Y', name: 'คุณขจรศักดิ์ แย้มสังข์', nickname: 'พี่จอน', position: 'RMC Excellence Director' },
+      { id: 'D8', code: 'D8', group: 'DINNER', bu: 'Energy', company: 'SCG Cement', golf: 'N', party: 'Y', name: 'คุณปริญญา วิลัยธรรม', nickname: 'แหล่', position: 'Mineral and Sourcing Business Director' },
+      { id: 'D9', code: 'D9', group: 'DINNER', bu: 'Energy', company: 'เรเปียแบร์', golf: 'N', party: 'Y', name: 'คุณเฮียน', nickname: 'คุณเฮียน', position: '-' },
+      { id: 'D10', code: 'D10', group: 'DINNER', bu: 'Energy', company: 'SCG International Corporations', golf: 'N', party: 'Y', name: 'คุณศุภกิจ วานะปุนะ', nickname: 'กิจ', position: 'Emerging Business and Partnership Director' },
+      { id: 'D11', code: 'D11', group: 'DINNER', bu: 'Energy', company: 'SCG International Corporations', golf: 'N', party: 'Y', name: 'คุณอัญชลี ชวนะลิขิกร', nickname: 'ใหญ่', position: 'EVP - International Business and Managing Director' },
+      { id: 'D12', code: 'D12', group: 'DINNER', bu: 'Packaging', company: 'บริษัท เอสซีจี แพคเกจจิ้ง จำกัด (มหาชน)', golf: 'N', party: 'Y', name: 'คุณมาโนช เก็จมะยูร', nickname: 'พี่เอ', position: 'Manager - Sourcing and Supply Management Department' },
+      { id: 'D13', code: 'D13', group: 'DINNER', bu: 'Packaging', company: 'บริษัท เอสซีจี แพคเกจจิ้ง จำกัด (มหาชน)', golf: 'N', party: 'Y', name: 'คุณศิริรัตน์ บุตรดี', nickname: 'พี่เหมี่ยว', position: 'Manager - Sourcing Solutions Department' },
+      { id: 'D14', code: 'D14', group: 'DINNER', bu: 'Steel', company: 'TATA Steel (Thailand)', golf: 'N', party: 'Y', name: 'คุณวิชาญ วรรณา', nickname: 'พี่วิชาญ', position: 'VP-จัดหา' },
+      { id: 'D15', code: 'D15', group: 'DINNER', bu: 'Cement', company: 'บริษัท เอสซีจี ดิสทริบิวชั่น จำกัด', golf: 'N', party: 'Y', name: 'คุณวิโรจน์ รุจิเจริญชัย', nickname: 'พี่เต่า', position: 'Northeastern Region Director' },
+      { id: 'D16', code: 'D16', group: 'DINNER', bu: 'Cement', company: 'เอสซีจี ซิเมนต์-ผลิตภัณฑ์ก่อสร้าง', golf: 'N', party: 'Y', name: 'คุณพัฒธนะ เจริญเสถียรโชค', nickname: 'พี่พัฒน์', position: 'Dura One Marketing and Strategic Management Manager' },
+      { id: 'D17', code: 'D17', group: 'DINNER', bu: 'Community', company: 'Jumbo Barges', golf: 'N', party: 'Y', name: 'Lim Shu Seng', nickname: 'อ.เส็ง', position: 'กรรมการผู้จัดการ' },
+      { id: 'D18', code: 'D18', group: 'DINNER', bu: 'Community', company: 'Jumbo Barges', golf: 'N', party: 'Y', name: 'คุณสากล', nickname: 'ปัง', position: 'รองกรรมการผู้จัดการ' },
+      { id: 'D19', code: 'D19', group: 'DINNER', bu: 'Cement', company: 'เอสซีจี ซิเมนต์-ผลิตภัณฑ์ก่อสร้าง', golf: 'N', party: 'Y', name: 'คุณจิณณาพล เบญจพงศ์', nickname: 'พี่จิณ', position: 'Direct and Affiliate Sales Manager' },
+    ];
+
+    const STORAGE_KEY = 'exec_golf_2026_photo_logbook_v2';
+    // photoStore shape: { [customerId]: { coverId: string|null, photos: [{ id, dataUrl, caption }] } }
+    let photoStore = {};
+    let activeChip = 'ALL';
+    let filteredIds = ATTENDEES.map(a => a.id);
+    let activeCustomerId = null;
+    let snowEnabled = true;
+
+    // =========================================================================
+    // 2. SNOWFLAKES EFFECT
+    // =========================================================================
+    function initSnow() {
+      const container = document.getElementById('snowContainer');
+      container.innerHTML = '';
+      const chars = ['❄', '❅', '•'];
+      for (let i = 0; i < 22; i++) {
+        const flake = document.createElement('span');
+        flake.className = 'snowflake';
+        flake.textContent = chars[i % chars.length];
+        flake.style.left = Math.random() * 100 + 'vw';
+        flake.style.fontSize = (8 + Math.random() * 12) + 'px';
+        flake.style.opacity = (0.25 + Math.random() * 0.45).toFixed(2);
+        flake.style.animationDuration = (10 + Math.random() * 12) + 's';
+        flake.style.animationDelay = (-Math.random() * 15) + 's';
+        container.appendChild(flake);
+      }
+    }
+
+    function toggleSnow() {
+      snowEnabled = !snowEnabled;
+      document.getElementById('snowContainer').style.display = snowEnabled ? 'block' : 'none';
+      document.getElementById('snowBtnText').textContent = snowEnabled ? 'ปิดหิมะ' : 'เปิดหิมะ';
+    }
+
+    // =========================================================================
+    // 3. STORAGE & HELPERS
+    // =========================================================================
+    function loadStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) photoStore = JSON.parse(raw);
+      } catch (e) {
+        photoStore = {};
+      }
+    }
+
+    function saveStore() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(photoStore));
+        return true;
+      } catch (e) {
+        showToast('พื้นที่เบราว์เซอร์เต็ม กรุณากด Export JSON สำรองข้อมูลหรือลบบางรูป', 'error');
+        return false;
+      }
+    }
+
+    function getRecord(id) {
+      if (!photoStore[id]) {
+        photoStore[id] = { coverId: null, photos: [] };
+      }
+      return photoStore[id];
+    }
+
+    function getCoverPhotoUrl(id) {
+      const rec = photoStore[id];
+      if (!rec || !rec.photos || rec.photos.length === 0) return null;
+      if (rec.coverId) {
+        const found = rec.photos.find(p => p.id === rec.coverId);
+        if (found) return found.dataUrl;
+      }
+      return rec.photos[0].dataUrl;
+    }
+
+    function getInitials(name) {
+      const clean = name.replace(/^(คุณ|นาย|นางสาว|นาง|ดร\.|Mr\.|Miss)\s*/i, '').trim();
+      const parts = clean.split(/\s+/);
+      if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+      return clean.slice(0, 2).toUpperCase();
+    }
+
+    function showToast(msg, type = 'success') {
+      const c = document.getElementById('toastContainer');
+      const el = document.createElement('div');
+      const bg = type === 'error' ? 'bg-red-600' : type === 'info' ? 'bg-navy' : 'bg-festive-dark';
+      el.className = `${bg} text-white px-4 py-2.5 rounded-xl shadow-lg text-sm flex items-center gap-2 transition-all duration-300`;
+      el.innerHTML = `<i class="fa-solid ${type === 'error' ? 'fa-circle-exclamation' : 'fa-circle-check'}"></i><span>${msg}</span>`;
+      c.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 300);
+      }, 2800);
+    }
+
+    function compressImage(file, maxSize = 1000, quality = 0.78) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = e => {
+          const img = new Image();
+          img.onload = () => {
+            let { width, height } = img;
+            if (width > height && width > maxSize) {
+              height = Math.round((height * maxSize) / width);
+              width = maxSize;
+            } else if (height > maxSize) {
+              width = Math.round((width * maxSize) / height);
+              height = maxSize;
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            canvas.getContext('2d').drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = reject;
+          img.src = e.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // =========================================================================
+    // 4. DIRECTORY & FILTERING
+    // =========================================================================
+    function populateBuSelect() {
+      const sel = document.getElementById('buSelect');
+      const bus = Array.from(new Set(ATTENDEES.map(a => a.bu))).sort();
+      bus.forEach(bu => {
+        const opt = document.createElement('option');
+        opt.value = bu;
+        opt.textContent = `BU: ${bu}`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function setGroupChip(chip) {
+      activeChip = chip;
+      document.querySelectorAll('.chip-btn').forEach(btn => {
+        btn.classList.toggle('chip-active', btn.dataset.chip === chip);
+      });
+      renderCards();
+    }
+
+    function resetAllFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('buSelect').value = 'ALL';
+      setGroupChip('ALL');
+    }
+
+    function updatePhotoStat() {
+      const count = ATTENDEES.filter(a => photoStore[a.id] && photoStore[a.id].photos && photoStore[a.id].photos.length > 0).length;
+      document.getElementById('statWithPhoto').textContent = count;
+    }
+
+    function renderCards() {
+      updatePhotoStat();
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const bu = document.getElementById('buSelect').value;
+
+      const list = ATTENDEES.filter(a => {
+        const rec = photoStore[a.id];
+        const hasPhoto = Boolean(rec && rec.photos && rec.photos.length > 0);
+        if (activeChip === 'HAS_PHOTO' && !hasPhoto) return false;
+        if (['GOLF_PARTY', 'DINNER', 'PRO'].includes(activeChip) && a.group !== activeChip) return false;
+        if (bu !== 'ALL' && a.bu !== bu) return false;
+        if (q) {
+          const hay = `${a.code} ${a.name} ${a.nickname} ${a.company} ${a.position} ${a.bu}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filteredIds = list.map(a => a.id);
+      document.getElementById('visibleCount').textContent = list.length;
+
+      const grid = document.getElementById('cardsGrid');
+      const empty = document.getElementById('emptyState');
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = list.map(a => {
+        const rec = photoStore[a.id];
+        const photoCount = rec && rec.photos ? rec.photos.length : 0;
+        const cover = getCoverPhotoUrl(a.id);
+
+        const groupLabel = a.group === 'PRO'
+          ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-100 text-amber-800">⭐ โปรกอล์ฟ</span>'
+          : a.golf === 'Y'
+            ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-blue-100 text-navy"><i class="fa-solid fa-golf-ball-tee mr-0.5"></i>Golf &amp; Party</span>'
+            : '<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-orange-100 text-festive-dark"><i class="fa-solid fa-utensils mr-0.5"></i>Dinner</span>';
+
+        const mediaHtml = cover
+          ? `<img src="${cover}" alt="${a.name}" class="w-full h-40 object-cover" />`
+          : `<div class="w-full h-40 bg-gradient-to-br from-navy to-navy-mid flex flex-col items-center justify-center relative">
+               <div class="w-16 h-16 rounded-2xl bg-festive/90 text-white font-bold text-2xl flex items-center justify-center shadow-lg border-2 border-xmasgold/70">
+                 ${getInitials(a.name)}
+               </div>
+               <span class="text-[11px] text-blue-200 mt-2"><i class="fa-solid fa-camera mr-1 text-festive-light"></i>กดเพื่อเพิ่มรูป</span>
+             </div>`;
+
+        return `
+          <article onclick="openPhotoModal('${a.id}')" class="bg-white rounded-2xl overflow-hidden border border-navy/10 shadow-sm card-hover cursor-pointer flex flex-col">
+            <div class="relative shrink-0">
+              ${mediaHtml}
+              <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-lg text-[11px] font-bold bg-navy/85 text-white backdrop-blur-sm">
+                No. ${a.code}
+              </span>
+              <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${photoCount > 0 ? 'bg-festive text-white shadow' : 'bg-white/90 text-navy'}">
+                <i class="fa-solid fa-camera mr-1"></i>${photoCount} รูป
+              </span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  ${groupLabel}
+                  <span class="text-[10px] font-semibold text-festive-dark bg-orange-50 px-2 py-0.5 rounded">${a.bu}</span>
+                </div>
+                <h3 class="font-bold text-navy text-sm leading-snug line-clamp-1 mt-1">${a.name}</h3>
+                <p class="text-xs font-medium text-festive-dark">${a.nickname !== '-' ? `(${a.nickname})` : ''}</p>
+                <p class="text-[11px] text-gray-500 line-clamp-1 mt-1">${a.position !== '-' ? a.position : a.company}</p>
+                <p class="text-[11px] text-gray-400 line-clamp-1">${a.company}</p>
+              </div>
+              <button type="button" class="mt-2 w-full py-2 rounded-xl bg-navy/5 hover:bg-festive text-navy hover:text-white text-xs font-semibold transition flex items-center justify-center gap-1.5 border border-navy/10">
+                <i class="fa-solid fa-images"></i> จัดการรูปภาพ
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 5. SIMPLE PHOTO LOG BOOK MODAL
+    // =========================================================================
+    function openPhotoModal(id) {
+      const a = ATTENDEES.find(x => x.id === id);
+      if (!a) return;
+      activeCustomerId = id;
+
+      document.getElementById('modalCode').textContent = `No. ${a.code}`;
+      document.getElementById('modalBu').textContent = `BU: ${a.bu}`;
+      document.getElementById('modalGroup').textContent = a.group === 'PRO' ? 'โปรกอล์ฟ' : a.golf === 'Y' ? 'Golf & Party' : 'Customer Dinner';
+      document.getElementById('modalName').textContent = a.name;
+      document.getElementById('modalNickname').textContent = a.nickname !== '-' ? `ชื่อเล่น: ${a.nickname}` : '';
+      document.getElementById('modalPosition').textContent = a.position !== '-' ? ` • ${a.position}` : '';
+      document.getElementById('modalCompany').textContent = a.company;
+      document.getElementById('modalInitials').textContent = getInitials(a.name);
+
+      // Modal Pagination
+      const list = filteredIds.includes(id) ? filteredIds : ATTENDEES.map(x => x.id);
+      const idx = list.indexOf(id);
+      document.getElementById('modalCounter').textContent = `${idx + 1} / ${list.length}`;
+      document.getElementById('modalPrevBtn').disabled = idx <= 0;
+      document.getElementById('modalNextBtn').disabled = idx >= list.length - 1;
+      document.getElementById('modalPrevBtn').classList.toggle('opacity-40', idx <= 0);
+      document.getElementById('modalNextBtn').classList.toggle('opacity-40', idx >= list.length - 1);
+
+      renderModalGallery();
+      document.getElementById('photoModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePhotoModal() {
+      document.getElementById('photoModal').classList.add('hidden');
+      document.body.style.overflow = '';
+      activeCustomerId = null;
+      renderCards();
+    }
+
+    function handleModalBackdrop(event) {
+      if (event.target.id === 'photoModal') closePhotoModal();
+    }
+
+    function navigateModal(step) {
+      if (!activeCustomerId) return;
+      const list = filteredIds.includes(activeCustomerId) ? filteredIds : ATTENDEES.map(x => x.id);
+      const next = list.indexOf(activeCustomerId) + step;
+      if (next >= 0 && next < list.length) openPhotoModal(list[next]);
+    }
+
+    function renderModalAvatar() {
+      const cover = getCoverPhotoUrl(activeCustomerId);
+      const img = document.getElementById('modalAvatarImg');
+      const init = document.getElementById('modalInitials');
+      if (cover) {
+        img.src = cover;
+        img.classList.remove('hidden');
+        init.classList.add('hidden');
+      } else {
+        img.src = '';
+        img.classList.add('hidden');
+        init.classList.remove('hidden');
+      }
+    }
+
+    function renderModalGallery() {
+      renderModalAvatar();
+      const rec = getRecord(activeCustomerId);
+      const grid = document.getElementById('modalGalleryGrid');
+      const empty = document.getElementById('modalGalleryEmpty');
+      document.getElementById('modalPhotoCount').textContent = rec.photos.length;
+
+      if (rec.photos.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      const activeCoverId = rec.coverId || rec.photos[0].id;
+      grid.innerHTML = rec.photos.map(p => {
+        const isCover = p.id === activeCoverId;
+        return `
+          <div class="print-gallery-item bg-white rounded-2xl overflow-hidden border ${isCover ? 'border-2 border-festive shadow-md' : 'border-gray-200 shadow-sm'} flex flex-col">
+            <div class="relative aspect-[4/3] bg-navy-soft cursor-pointer group overflow-hidden" onclick="openLightbox('${p.id}')">
+              <img src="${p.dataUrl}" alt="${p.caption || 'รูปภาพลูกค้า'}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+              ${isCover ? `<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-bold bg-festive text-white shadow"><i class="fa-solid fa-star mr-0.5"></i>รูปปกการ์ด</span>` : ''}
+              <button
+                onclick="event.stopPropagation(); deletePhoto('${p.id}')"
+                class="absolute top-2 right-2 w-8 h-8 rounded-full bg-red-600/90 hover:bg-red-700 text-white text-xs flex items-center justify-center shadow no-print"
+                title="ลบรูปนี้"
+              >
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+            <div class="p-2.5 space-y-2">
+              <input
+                type="text"
+                value="${(p.caption || '').replace(/"/g, '&quot;')}"
+                onchange="updateCaption('${p.id}', this.value)"
+                placeholder="ใส่คำบรรยายสั้นๆ (ไม่บังคับ)"
+                class="w-full px-2.5 py-1.5 rounded-lg border border-gray-200 focus:border-festive outline-none text-xs"
+              />
+              ${!isCover ? `
+                <button onclick="setCoverPhoto('${p.id}')" class="w-full py-1.5 rounded-lg bg-navy/5 hover:bg-navy text-navy hover:text-white text-[11px] font-medium transition no-print">
+                  <i class="fa-regular fa-star mr-1"></i>ตั้งเป็นรูปปกการ์ด
+                </button>
+              ` : `
+                <div class="text-center text-[11px] text-festive-dark font-medium py-1 no-print">
+                  <i class="fa-solid fa-check mr-1"></i>กำลังใช้เป็นรูปปกการ์ด
+                </div>
+              `}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function processFiles(files) {
+      if (!activeCustomerId) return;
+      const rec = getRecord(activeCustomerId);
+      let added = 0;
+
+      for (const file of files) {
+        if (!file.type.startsWith('image/')) continue;
+        try {
+          const dataUrl = await compressImage(file, 1000, 0.78);
+          const photo = {
+            id: 'p_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+            dataUrl,
+            caption: '',
+          };
+          rec.photos.unshift(photo);
+          if (!rec.coverId) rec.coverId = photo.id;
+          added++;
+        } catch (err) {
+          console.error(err);
+        }
+      }
+
+      if (added > 0 && saveStore()) {
+        renderModalGallery();
+        updatePhotoStat();
+        showToast(`เพิ่มรูปภาพเรียบร้อยแล้ว ${added} รูป`);
+      }
+    }
+
+    function handlePhotoUpload(event) {
+      const files = Array.from(event.target.files);
+      if (files.length) processFiles(files);
+      event.target.value = '';
+    }
+
+    function updateCaption(photoId, text) {
+      const rec = getRecord(activeCustomerId);
+      const p = rec.photos.find(x => x.id === photoId);
+      if (p) {
+        p.caption = text.trim();
+        saveStore();
+      }
+    }
+
+    function setCoverPhoto(photoId) {
+      const rec = getRecord(activeCustomerId);
+      rec.coverId = photoId;
+      saveStore();
+      renderModalGallery();
+      showToast('ตั้งเป็นรูปปกการ์ดเรียบร้อยแล้ว');
+    }
+
+    function deletePhoto(photoId) {
+      const rec = getRecord(activeCustomerId);
+      rec.photos = rec.photos.filter(p => p.id !== photoId);
+      if (rec.coverId === photoId) {
+        rec.coverId = rec.photos.length ? rec.photos[0].id : null;
+      }
+      saveStore();
+      renderModalGallery();
+      updatePhotoStat();
+      showToast('ลบรูปภาพแล้ว', 'info');
+    }
+
+    function openLightbox(photoId) {
+      const rec = getRecord(activeCustomerId);
+      const p = rec.photos.find(x => x.id === photoId);
+      if (!p) return;
+      document.getElementById('lightboxImg').src = p.dataUrl;
+      document.getElementById('lightboxCaption').textContent = p.caption || '';
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox(event, force = false) {
+      if (force || event.target.id === 'lightboxModal') {
+        document.getElementById('lightboxModal').classList.add('hidden');
+      }
+    }
+
+    // Drag & Drop inside Modal
+    function setupDropZone() {
+      const dz = document.getElementById('uploadDropZone');
+      ['dragenter', 'dragover'].forEach(evt => {
+        dz.addEventListener(evt, e => {
+          e.preventDefault();
+          e.stopPropagation();
+          dz.classList.add('drop-active');
+        });
+      });
+      ['dragleave', 'drop'].forEach(evt => {
+        dz.addEventListener(evt, e => {
+          e.preventDefault();
+          e.stopPropagation();
+          dz.classList.remove('drop-active');
+        });
+      });
+      dz.addEventListener('drop', e => {
+        const files = Array.from(e.dataTransfer.files);
+        if (files.length) processFiles(files);
+      });
+    }
+
+    // =========================================================================
+    // 6. EXPORT / IMPORT JSON
+    // =========================================================================
+    function exportData() {
+      const payload = {
+        app: 'Executive Golf & New Year Party 2026 - Photo Log Book',
+        exportedAt: new Date().toISOString(),
+        data: photoStore,
+      };
+      const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `exec-golf-2026-photos-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('ส่งออกไฟล์สำรองรูปภาพ (JSON) สำเร็จ');
+    }
+
+    function importData(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          const incoming = parsed.data || parsed;
+          if (typeof incoming !== 'object' || Array.isArray(incoming)) throw new Error('bad');
+          photoStore = incoming;
+          saveStore();
+          renderCards();
+          if (activeCustomerId) renderModalGallery();
+          showToast('นำเข้าข้อมูลรูปภาพสำรองสำเร็จแล้ว');
+        } catch (err) {
+          showToast('ไฟล์ JSON ไม่ถูกต้อง', 'error');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    // Keyboard shortcuts
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (!document.getElementById('lightboxModal').classList.contains('hidden')) {
+          closeLightbox(null, true);
+        } else if (!document.getElementById('photoModal').classList.contains('hidden')) {
+          closePhotoModal();
+        }
+      }
+    });
+
+    // =========================================================================
+    // 7. BOOTSTRAP
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      initSnow();
+      loadStore();
+      populateBuSelect();
+      renderCards();
+      setupDropZone();
+    });
+  </script>
+</body>
+</html>
